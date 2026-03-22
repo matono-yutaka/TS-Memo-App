@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>TS Memo App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<h1>メモアプリ</h1>
+
+<input id="title" placeholder="タイトル" />
+
+<br><br>
+
+<textarea id="content" placeholder="内容"></textarea>
+
+<br><br>
+
+<button id="addBtn">メモ追加</button>
+<button id="cancelBtn" style="display:none;">キャンセル</button>
+<input id="searchInput" type="text" placeholder="検索">
+<select id="sortSelect">
+  <option value="new">新しい順</option>
+  <option value="old">古い順</option>
+</select>
+
+<hr>
+
+<ul id="memoList"></ul>
+
+<div id="modal" style="display:none;">
+  <div id="modalContent">
+    <h2 id="modalTitle"></h2>
+    <p id="modalText"></p>
+    <p id="modalDate"></p>
+    <p id="modalUpdate"></p>
+    <button id="closeModal">閉じる</button>
+  </div>
+</div>
+
+<script type="module" src="../dist/index.js"></script>
+
+</body>
+</html>
